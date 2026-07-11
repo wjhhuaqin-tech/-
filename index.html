@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>张三 - 个人主页</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome 图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Dify Chatbot 样式 -->
+    <style>
+        #dify-chatbot-bubble-button {
+            background-color: #1C64F2 !important;
+        }
+        #dify-chatbot-bubble-window {
+            width: 24rem !important;
+            height: 40rem !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- ========== 导航栏 ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">ZhangSan</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">首页</a></li>
+                <li><a href="#about" class="nav-link">关于我</a></li>
+                <li><a href="#skills" class="nav-link">技能</a></li>
+                <li><a href="#projects" class="nav-link">项目</a></li>
+                <li><a href="#contact" class="nav-link">联系我</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== 首页 / Hero ========== -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="hero-greeting">你好，我是</p>
+            <h1 class="hero-name">张三</h1>
+            <div class="hero-typing">
+                <span id="typingText"></span><span class="cursor">|</span>
+            </div>
+            <p class="hero-desc">热爱技术，专注于创造优秀的数字体验</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">查看作品</a>
+                <a href="#contact" class="btn btn-outline">联系我</a>
+            </div>
+            <div class="hero-socials">
+                <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" title="邮箱"><i class="fas fa-envelope"></i></a>
+                <a href="#" title="微信"><i class="fab fa-weixin"></i></a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>向下滚动</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ========== 关于我 ========== -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-grid">
+                <div class="about-img-wrapper">
+                    <div class="about-img-placeholder">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>一名热爱创造的 <span class="highlight">全栈开发者</span></h3>
+                    <p>
+                        你好！我是一名充满热情的全栈开发者，拥有 X 年的 Web 开发经验。
+                        我喜欢将复杂的问题转化为简单、优雅的解决方案。
+                    </p>
+                    <p>
+                        我的技术栈涵盖前端和后端，从使用 React 构建交互式用户界面，
+                        到使用 Node.js 设计可扩展的 API 服务。我始终保持着对新技术的
+                        好奇心和学习热情。
+                    </p>
+                    <p>
+                        工作之余，我喜欢开源贡献、写技术博客，以及探索最新的技术趋势。
+                    </p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span class="info-label">姓名：</span>
+                            <span>张三</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">邮箱：</span>
+                            <span>zhangsan@example.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">位置：</span>
+                            <span>中国 · 北京</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">状态：</span>
+                            <span class="status-dot"></span> 开放合作
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-primary" download>下载简历</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 技能 ========== -->
+    <section id="skills" class="skills section bg-light">
+        <div class="container">
+            <h2 class="section-title">专业技能</h2>
+            <p class="section-subtitle">我熟练掌握的技术和工具</p>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3>前端开发</h3>
+                    <div class="skill-tags">
+                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                        <span>React</span><span>Vue.js</span><span>TypeScript</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-server"></i></div>
+                    <h3>后端开发</h3>
+                    <div class="skill-tags">
+                        <span>Node.js</span><span>Python</span><span>Java</span>
+                        <span>Express</span><span>Django</span><span>REST API</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <h3>数据库</h3>
+                    <div class="skill-tags">
+                        <span>MySQL</span><span>MongoDB</span><span>PostgreSQL</span>
+                        <span>Redis</span><span>Prisma</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-tools"></i></div>
+                    <h3>工具 & 其他</h3>
+                    <div class="skill-tags">
+                        <span>Git</span><span>Docker</span><span>Linux</span>
+                        <span>AWS</span><span>CI/CD</span><span>Figma</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 项目作品 ========== -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title">项目作品</h2>
+            <p class="section-subtitle">我参与和完成的部分项目</p>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="web">Web 应用</button>
+                <button class="filter-btn" data-filter="mobile">移动端</button>
+                <button class="filter-btn" data-filter="other">其他</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>电商平台</h3>
+                        <p>一个全栈电商网站，支持商品浏览、购物车、在线支付等功能。</p>
+                        <div class="project-tags">
+                            <span>React</span><span>Node.js</span><span>MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" title="源码"><i class="fab fa-github"></i> 源码</a>
+                            <a href="#" title="演示"><i class="fas fa-external-link-alt"></i> 演示</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="web">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>任务管理系统</h3>
+                        <p>团队协作看板工具，支持任务分配、进度追踪、实时通知。</p>
+                        <div class="project-tags">
+                            <span>Vue.js</span><span>Express</span><span>Socket.io</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" title="源码"><i class="fab fa-github"></i> 源码</a>
+                            <a href="#" title="演示"><i class="fas fa-external-link-alt"></i> 演示</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="mobile">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>健身追踪 App</h3>
+                        <p>移动端健身记录应用，支持运动数据可视化、训练计划定制。</p>
+                        <div class="project-tags">
+                            <span>React Native</span><span>Firebase</span><span>Chart.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" title="源码"><i class="fab fa-github"></i> 源码</a>
+                            <a href="#" title="演示"><i class="fas fa-external-link-alt"></i> 演示</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="web">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-cloud-sun"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>天气预报应用</h3>
+                        <p>基于第三方 API 的天气查询应用，支持城市搜索、7天预报。</p>
+                        <div class="project-tags">
+                            <span>JavaScript</span><span>OpenWeather API</span><span>CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" title="源码"><i class="fab fa-github"></i> 源码</a>
+                            <a href="#" title="演示"><i class="fas fa-external-link-alt"></i> 演示</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="other">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>组件库设计</h3>
+                        <p>基于设计规范的自定义 UI 组件库，包含 30+ 常用组件。</p>
+                        <div class="project-tags">
+                            <span>TypeScript</span><span>Storybook</span><span>Rollup</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" title="源码"><i class="fab fa-github"></i> 源码</a>
+                            <a href="#" title="演示"><i class="fas fa-external-link-alt"></i> 演示</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="mobile">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>美食分享社区</h3>
+                        <p>美食爱好者社交平台，支持图文分享、评论互动、附近推荐。</p>
+                        <div class="project-tags">
+                            <span>Flutter</span><span>Node.js</span><span>PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" title="源码"><i class="fab fa-github"></i> 源码</a>
+                            <a href="#" title="演示"><i class="fas fa-external-link-alt"></i> 演示</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 联系我 ========== -->
+    <section id="contact" class="contact section bg-light">
+        <div class="container">
+            <h2 class="section-title">联系我</h2>
+            <p class="section-subtitle">有任何想法或合作意向？欢迎随时联系</p>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>邮箱</h4>
+                            <p>zhangsan@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>地址</h4>
+                            <p>中国 · 北京</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>电话</h4>
+                            <p>+86 138-0000-0000</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="您的姓名" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="您的邮箱" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="主题">
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="您的消息..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <i class="fas fa-paper-plane"></i> 发送消息
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 页脚 ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-socials">
+                <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" title="邮箱"><i class="fas fa-envelope"></i></a>
+                <a href="#" title="微信"><i class="fab fa-weixin"></i></a>
+                <a href="#" title="微博"><i class="fab fa-weibo"></i></a>
+            </div>
+            <p class="footer-text">
+                &copy; <span id="year"></span> 张三. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- 回到顶部按钮 -->
+    <button class="back-to-top" id="backToTop" title="回到顶部">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+
+    <!-- Dify Chatbot -->
+    <script>
+        window.difyChatbotConfig = {
+            token: 'fVPlpmN2bf6LF7bq',
+            inputs: {
+                // 可在此定义 Start 节点的输入变量
+                // key 为变量名
+                // e.g.
+                // name: "NAME"
+            },
+            systemVariables: {
+                // user_id: '可在此定义用户 ID',
+                // conversation_id: '可在此定义会话 ID，必须为有效的 UUID',
+            },
+            userVariables: {
+                // avatar_url: '可在此定义用户头像 URL',
+                // name: '可在此定义用户名称',
+            },
+        }
+    </script>
+    <script
+        src="https://udify.app/embed.min.js"
+        id="fVPlpmN2bf6LF7bq"
+        defer>
+    </script>
+</body>
+</html>
